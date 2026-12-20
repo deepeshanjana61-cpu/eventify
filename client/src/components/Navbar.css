@@ -1,0 +1,114 @@
+.eventify-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid #f0e8df;
+}
+
+.navbar-inner {
+    min-height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+
+.navbar-logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #292524;
+    font-size: 29px;
+    font-weight: 850;
+    letter-spacing: -1.5px;
+    text-decoration: none;
+}
+
+.navbar-logo span {
+    color: #f47700;
+    font-size: 35px;
+}
+
+/* NAVIGATION LINKS */
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.navbar-links a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 20px;
+    border-radius: 30px;
+    color: #78716c;
+    font-size: 15px;
+    font-weight: 650;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.navbar-links a:hover {
+    background: #fff0dc;
+    color: #f47700;
+}
+
+.navbar-links a.active {
+    background: #fff0dc;
+    color: #f47700;
+}
+
+/* NAVBAR BUTTON */
+
+.navbar-cta {
+    background: #f47700 !important;
+    color: #ffffff !important;
+    border-radius: 30px !important;
+    height: 44px !important;
+    padding: 0 22px !important;
+    font-size: 13px !important;
+    font-weight: 750 !important;
+    transition: all 0.3s ease !important;
+}
+
+.navbar-cta:hover {
+    background: #dc6900 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(244, 119, 0, 0.2);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+    .navbar-inner {
+        min-height: 75px;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .navbar-links {
+        gap: 2px;
+    }
+
+    .navbar-links a {
+        padding: 9px 13px;
+        font-size: 13px;
+    }
+
+    .navbar-logo {
+        font-size: 24px;
+    }
+
+    .navbar-cta {
+        display: none !important;
+    }
+}
